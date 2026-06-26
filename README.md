@@ -140,7 +140,7 @@ Note: The dataset contains 20 audio samples. Results should be interpreted as pr
 ## 🚀 Installation
 
 # Clone Repository
-git clone https://github.com/yourusername/audio-fake-news-detector.git
+git clone https://github.com/kunalshridhar1/B198-c5-c8-c9-End-to-End-Software-Engineering-Project.git
 cd audio-fake-news-detector
 
 # Create Virtual Environment
